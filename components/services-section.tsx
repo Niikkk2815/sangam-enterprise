@@ -6,8 +6,40 @@ import { ArrowRight } from "lucide-react"
 
 const services = [
   {
-    id: "grinding",
+    id: "pump-erection",
     tag: "01",
+    title: "Pump Erection & Alignment",
+    short: "Professional pump installation & alignment",
+    description:
+      "Complete pump erection, precision alignment, and foundation work for all types of industrial pumps. Our skilled technicians perform accurate leveling, coupling alignment, and baseplate installation using laser alignment tools. We handle centrifugal pumps, process pumps, and high-pressure pumps from manufacturers like Xylem, KBL-Pune, and Voith.",
+    highlights: [
+      "Foundation preparation & grouting",
+      "Precision laser alignment",
+      "Coupling & impeller alignment",
+      "Multi-pump system installation",
+    ],
+    image: "/images/work-pump-complete.jpg",
+    accent: "from-blue-500/20 to-primary/10",
+  },
+  {
+    id: "pump-commissioning",
+    tag: "02",
+    title: "Pump Commissioning & Testing",
+    short: "Complete pump system commissioning",
+    description:
+      "Full pump system commissioning including pressure testing, flow calibration, vibration analysis, and performance optimization. We conduct thorough testing procedures, document all parameters, and ensure pumps meet OEM specifications. Our commissioning services include parallel pump configurations and system integration testing.",
+    highlights: [
+      "Pressure & flow testing",
+      "Vibration analysis & balancing",
+      "Performance curve verification",
+      "OEM documentation & handover",
+    ],
+    image: "/images/work-conveyor-complete.jpg",
+    accent: "from-green-500/20 to-teal-500/10",
+  },
+  {
+    id: "grinding",
+    tag: "03",
     title: "Grinding Works",
     short: "Precision surface & cylindrical grinding",
     description:
@@ -23,7 +55,7 @@ const services = [
   },
   {
     id: "balancing",
-    tag: "02",
+    tag: "04",
     title: "Balancing Works",
     short: "Dynamic & static rotor balancing",
     description:
@@ -39,7 +71,7 @@ const services = [
   },
   {
     id: "turbine",
-    tag: "03",
+    tag: "05",
     title: "Template Fitment for Turbines",
     short: "Precision turbine component fitment",
     description:
@@ -55,7 +87,7 @@ const services = [
   },
   {
     id: "sandblasting",
-    tag: "04",
+    tag: "06",
     title: "Sand Blasting Works",
     short: "Surface preparation & cleaning",
     description:
@@ -71,11 +103,11 @@ const services = [
   },
   {
     id: "painting",
-    tag: "05",
+    tag: "07",
     title: "Painting Works",
     short: "Industrial coatings & protective painting",
     description:
-      "Professional industrial painting and anti-corrosion coating services. We apply primers, epoxy, polyurethane, and high-build coatings on fabricated structures, machinery components, and conveyor systems. All painting is done in a controlled environment with proper DFT (dry film thickness) checks.",
+      "Professional industrial painting and anti-corrosion coating services. We apply primers, epoxy, polyurethane, and high-build coatings on industrial structures, machinery components, and equipment. All painting is done in a controlled environment with proper DFT (dry film thickness) checks.",
     highlights: [
       "Epoxy & polyurethane coatings",
       "Anti-corrosion & weather protection",
@@ -87,7 +119,7 @@ const services = [
   },
   {
     id: "packaging",
-    tag: "06",
+    tag: "08",
     title: "Packaging Works",
     short: "Export-grade industrial packaging",
     description:
@@ -132,10 +164,10 @@ export function ServicesSection() {
             What We Do
           </span>
           <h2 className="text-3xl lg:text-4xl xl:text-[2.6rem] font-extrabold text-foreground tracking-tight text-balance leading-[1.15] mb-4">
-            End-to-End Industrial Services
+            Complete Industrial Services
           </h2>
           <p className="text-muted-foreground text-base font-medium leading-relaxed text-pretty">
-            From raw material to finished, packaged product — we manage the complete manufacturing cycle.
+            From pump erection and commissioning to precision machining and finishing — we provide comprehensive industrial services.
             Every service is backed by skilled tradespeople, precision equipment, and rigorous quality checks.
           </p>
           <div className="mt-4 inline-flex items-center gap-2 bg-accent/10 border border-accent/30 text-foreground font-semibold text-sm px-4 py-2.5 rounded-lg">
@@ -223,11 +255,11 @@ export function ServicesSection() {
               <h3 className="text-white font-extrabold text-lg mb-1">Also Offering</h3>
               <div className="flex flex-wrap gap-x-6 gap-y-1">
                 {[
-                  "Building Fabrication",
-                  "Conveyor Fabrication",
-                  "Machining Work",
-                  "Industrial Fabrication",
+                  "On-Site Pump Erection",
+                  "Commissioning Services",
+                  "Precision Machining",
                   "Structural Steel Work",
+                  "Equipment Installation",
                 ].map((s) => (
                   <span key={s} className="text-white/80 text-sm font-medium">
                     · {s}

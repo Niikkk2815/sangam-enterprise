@@ -43,7 +43,7 @@ export function HeroSection() {
       <div className="absolute inset-0 z-0" style={{ width: "100%", height: "100%" }}>
         <Image
           src="/images/hero-fabrication.jpg"
-          alt="Sangam Enterprise fabrication workshop"
+          alt="Sangam Enterprise industrial workshop and facility"
           fill
           className="object-cover object-center"
           priority
@@ -74,12 +74,12 @@ export function HeroSection() {
             {/* Headline */}
             <div className="reveal delay-100">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-extrabold text-white leading-[1.05] tracking-tight text-balance">
-                Precision Industrial{" "}
-                <span className="text-accent">Fabrication</span>
-                {" "}&amp; Engineering
+                Quality Industrial{" "}
+                <span className="text-accent">Services</span>
+                {" "}& Engineering
               </h1>
               <p className="mt-5 text-white/75 text-base lg:text-lg leading-relaxed font-medium max-w-xl text-pretty">
-                Sangam Enterprise delivers end-to-end fabrication, grinding, balancing, turbine
+                Sangam Enterprise delivers end-to-end pump erection, commissioning, grinding, balancing, turbine
                 fitment, sand blasting, painting, and packaging — trusted by Xylem, Voith,
                 KBL-Pune and more across India.
               </p>

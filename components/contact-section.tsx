@@ -4,16 +4,14 @@ import { useEffect, useRef, useState } from "react"
 import { Phone, Mail, MapPin, Clock, Send, ChevronDown, Building2, Factory } from "lucide-react"
 
 const services = [
+  "Pump Erection & Commissioning",
   "Grinding Works",
   "Balancing Works",
   "Template Fitment for Turbines",
   "Sand Blasting Works",
   "Painting Works",
   "Packaging Works",
-  "Building Fabrication",
-  "Conveyor Fabrication",
   "Machining Work",
-  "Industrial Fabrication",
   "Other / Not Listed",
 ]
 

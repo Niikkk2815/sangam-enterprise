@@ -5,16 +5,14 @@ import Link from "next/link"
 import { Phone, Mail, MapPin, ArrowUp, ExternalLink } from "lucide-react"
 
 const services = [
+  "Pump Erection & Commissioning",
   "Grinding Works",
   "Balancing Works",
   "Template Fitment for Turbines",
   "Sand Blasting Works",
   "Painting Works",
   "Packaging Works",
-  "Building Fabrication",
-  "Conveyor Fabrication",
   "Machining Work",
-  "Industrial Fabrication",
 ]
 
 const quickLinks = [

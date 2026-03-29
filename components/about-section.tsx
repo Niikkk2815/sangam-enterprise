@@ -74,7 +74,7 @@ export function AboutSection() {
             <div className="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-2xl shadow-foreground/10 border border-border/40" style={{ position: "relative !important" } as any}>
               <Image
                 src="/images/fabrication-workshop.jpg"
-                alt="Sangam Enterprise fabrication workshop"
+                alt="Sangam Enterprise industrial workshop facility"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -105,11 +105,11 @@ export function AboutSection() {
                 Who We Are
               </span>
               <h2 className="text-3xl lg:text-4xl font-extrabold text-foreground tracking-tight text-balance leading-[1.15] mb-5">
-                Gujarat&apos;s Trusted Industrial Fabrication Partner Since 2010
+                Gujarat&apos;s Trusted Industrial Services Partner Since 2010
               </h2>
               <p className="text-muted-foreground leading-relaxed font-medium text-base mb-4 text-pretty">
                 Sangam Enterprise is a Vadodara-based proprietorship firm established in 2010, specializing in industrial
-                fabrication, precision machining, grinding, dynamic balancing, turbine fitment, sand
+                services, precision machining, grinding, dynamic balancing, turbine fitment, sand
                 blasting, painting, and packaging services. We operate from a well-equipped facility
                 in Karelibaug and workshop at Makarpura GIDC, Vadodara, serving clients across the pumps, power, and heavy
                 engineering industries.
@@ -176,11 +176,11 @@ export function AboutSection() {
           {[
             {
               title: "Our Mission",
-              body: "To deliver precision-engineered fabrication, machining, and finishing services that enable our clients to operate reliable, high-performance industrial equipment — on time, every time.",
+              body: "To deliver precision-engineered services, machining, and finishing solutions that enable our clients to operate reliable, high-performance industrial equipment — on time, every time.",
             },
             {
               title: "Our Vision",
-              body: "To be the most trusted fabrication partner in western India, recognized by leading manufacturers for our technical competence, workforce quality, and commitment to zero-defect delivery.",
+              body: "To be the most trusted industrial services partner in western India, recognized by leading manufacturers for our technical competence, workforce quality, and commitment to zero-defect delivery.",
             },
             {
               title: "Our Values",

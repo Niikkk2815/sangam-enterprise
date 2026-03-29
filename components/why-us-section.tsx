@@ -15,7 +15,7 @@ const reasons = [
     icon: Clock,
     title: "15+ Years of Proven Experience",
     description:
-      "Since 2010, we have built an impeccable track record across grinding, balancing, fabrication, turbine fitment, sand blasting, painting, and packaging — serving demanding industrial clients who cannot afford errors.",
+      "Since 2010, we have built an impeccable track record across pump erection, commissioning, grinding, balancing, turbine fitment, sand blasting, painting, and packaging — serving demanding industrial clients who cannot afford errors.",
   },
   {
     icon: Wrench,

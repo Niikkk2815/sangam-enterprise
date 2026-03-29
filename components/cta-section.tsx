@@ -43,11 +43,11 @@ export function CTASection() {
                 Start Your Project
               </span>
               <h2 className="text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-[1.15] text-balance mb-4">
-                Ready to Discuss Your Fabrication Requirements?
+                Ready to Discuss Your Industrial Service Requirements?
               </h2>
               <p className="text-white/70 text-base font-medium leading-relaxed text-pretty">
-                Whether it is a one-off component, a recurring production run, or a complete
-                turnkey fabrication and finishing job — our team will review your drawings,
+                Whether it is pump erection, commissioning, grinding, balancing, turbine fitment, or a complete
+                turnkey industrial service job — our team will review your requirements,
                 advise on the best process, and deliver a detailed quotation within 24 hours.
               </p>
             </div>

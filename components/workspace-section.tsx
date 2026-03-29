@@ -6,8 +6,8 @@ import Image from "next/image"
 const photos = [
   {
     src: "/images/fabrication-workshop.jpg",
-    alt: "Sangam Enterprise fabrication workshop",
-    label: "Fabrication Workshop",
+    alt: "Sangam Enterprise industrial workshop",
+    label: "Industrial Workshop",
     span: "col-span-2 row-span-2",
   },
   {

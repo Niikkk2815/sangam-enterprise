@@ -20,8 +20,11 @@ export const metadata: Metadata = {
       {
         url: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path d="M20 2L35.588 11V29L20 38L4.412 29V11L20 2Z" fill="%231a2e5e"/><path d="M20 2L35.588 11L20 11L4.412 11L20 2Z" fill="%23d97706" opacity="0.9"/><text x="10" y="25.5" font-family="Arial, sans-serif" font-weight="800" font-size="13" fill="white" letter-spacing="-0.5">SE</text></svg>',
         type: 'image/svg+xml',
-      }
-    ]
+      },
+      '/favicon.jpg'
+    ],
+    shortcut: '/favicon.jpg',
+    apple: '/favicon.jpg',
   },
   keywords: [
     'pump erection Vadodara',
@@ -61,21 +64,16 @@ export const metadata: Metadata = {
         url: '/images/hero-fabrication.jpg',
         width: 1200,
         height: 630,
-        alt: 'Sangam Enterprise Industrial Fabrication Facility',
+        alt: 'Sangam Enterprise Industrial Services Facility',
         type: 'image/jpeg',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sangam Enterprise | Industrial Fabrication Services',
-    description: 'Precision fabrication, grinding, balancing, and engineering services in Vadodara.',
+    title: 'Sangam Enterprise | Industrial Services',
+    description: 'Quality industrial services, grinding, balancing, and engineering services in Vadodara.',
     images: ['/images/hero-fabrication.jpg'],
-  },
-  icons: {
-    icon: '/favicon.jpg',
-    shortcut: '/favicon.jpg',
-    apple: '/favicon.jpg',
   },
   generator: 'v0.app',
 }
@@ -109,7 +107,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               name: 'Sangam Enterprise',
               image: 'https://sangam-enterprise.in/images/hero-fabrication.jpg',
               description:
-                'Industrial fabrication, grinding, balancing, turbine fitment, sand blasting, painting, and precision engineering services',
+                'Industrial services, grinding, balancing, turbine fitment, sand blasting, painting, and precision engineering services',
               url: 'https://sangam-enterprise.in',
               telephone: '+91-9974880864',
               email: 'info@sangamenterprise.in',
@@ -144,15 +142,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 email: 'info@sangamenterprise.in',
               },
               knowsAbout: [
-                'Industrial Fabrication',
-                'Metal Fabrication',
+                'Pump Erection',
+                'Pump Commissioning',
                 'CNC Machining',
                 'Grinding Works',
                 'Balancing Services',
                 'Turbine Fitment',
                 'Sand Blasting',
                 'Precision Engineering',
-                'Conveyor Fabrication',
                 'Painting Services',
                 'Packaging Services',
               ],
@@ -169,7 +166,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               name: 'Sangam Enterprise',
               url: 'https://sangam-enterprise.in',
               logo: 'https://sangam-enterprise.in/favicon.jpg',
-              description: 'Industrial fabrication and precision engineering services',
+              description: 'Industrial services and precision engineering services',
               sameAs: ['https://www.indiamart.com/sangamenterprise-49490383/'],
               foundingDate: '2010',
               contactPoint: {

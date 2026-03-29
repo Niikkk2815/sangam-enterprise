@@ -86,8 +86,25 @@ const services = [
     accent: "from-slate-500/20 to-primary/10",
   },
   {
-    id: "sandblasting",
+    id: "turbine-runner",
     tag: "06",
+    title: "Turbine Runner Machining & Assembly",
+    short: "Complete turbine runner manufacturing & fitment",
+    description:
+      "Complete turbine runner manufacturing, precision machining, blade/bucket fitment, and assembly. Our facility performs high-precision CNC machining on runner shafts, blade attachment hubs, and critical geometric surfaces. We handle balancing, blade installation with exact positioning, and quality verification to ensure runners meet stringent OEM specifications for reliability and performance.",
+    highlights: [
+      "Precision CNC machining of runner components",
+      "Blade & bucket fitment to exact tolerances",
+      "Dynamic balancing post-assembly",
+      "Surface inspection & quality certification",
+      "Complete documentation & traceability",
+    ],
+    image: "/images/turbine-fitment.jpg",
+    accent: "from-indigo-500/20 to-blue-500/10",
+  },
+  {
+    id: "sandblasting",
+    tag: "07",
     title: "Sand Blasting Works",
     short: "Surface preparation & cleaning",
     description:
@@ -256,9 +273,9 @@ export function ServicesSection() {
               <div className="flex flex-wrap gap-x-6 gap-y-1">
                 {[
                   "On-Site Pump Erection",
-                  "Commissioning Services",
+                  "Commissioning & Testing",
+                  "Turbine Runner Assembly",
                   "Precision Machining",
-                  "Structural Steel Work",
                   "Equipment Installation",
                 ].map((s) => (
                   <span key={s} className="text-white/80 text-sm font-medium">

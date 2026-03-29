@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://sangam-enterprise.in'),
   title: 'Sangam Enterprise | Pump Erection & Commissioning, Grinding & Engineering — Vadodara',
   description:
-    'Sangam Enterprise — GST-registered pump erection, commissioning, CNC machining, grinding, balancing, turbine fitment, sand blasting, painting & packaging services in Vadodara, Gujarat. 50+ skilled employees, 15+ years excellence. Trusted partner of Xylem, Voith, KBL-Pune, Jyoti Labs.',
+    'Sangam Enterprise — GST-registered pump erection, commissioning, turbine runner machining, CNC machining, grinding, balancing, turbine fitment, sand blasting, painting & packaging services in Vadodara, Gujarat. 50+ skilled employees, 15+ years excellence. Trusted partner of Xylem, Voith, KBL-Pune, Jyoti Labs.',
   icons: {
     icon: [
       {
@@ -29,9 +29,12 @@ export const metadata: Metadata = {
   keywords: [
     'pump erection Vadodara',
     'pump commissioning Gujarat',
+    'turbine runner machining',
+    'turbine runner assembly',
     'industrial pump installation',
     'mechanical erection services',
     'pump alignment and balancing',
+    'turbine runner manufacturing',
     'grinding works',
     'balancing services',
     'turbine fitment works',
@@ -42,6 +45,7 @@ export const metadata: Metadata = {
     'manufacturing services Gujarat',
     'industrial services Karelibaug',
     'precision machining Vadodara',
+    'turbine component machining',
   ],
   authors: [{ name: 'Sangam Enterprise', url: 'https://sangam-enterprise.in' }],
   creator: 'Sangam Enterprise',
@@ -58,7 +62,7 @@ export const metadata: Metadata = {
     siteName: 'Sangam Enterprise',
     title: 'Sangam Enterprise | Pump Erection & Commissioning Services',
     description:
-      'Leading pump erection, commissioning, grinding, balancing, and precision engineering services in Vadodara. Trusted by Xylem, Voith, KBL-Pune.',
+      'Leading pump erection, commissioning, turbine runner machining, grinding, balancing, and precision engineering services in Vadodara. Trusted by Xylem, Voith, KBL-Pune.',
     images: [
       {
         url: '/images/hero-fabrication.jpg',
@@ -107,7 +111,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               name: 'Sangam Enterprise',
               image: 'https://sangam-enterprise.in/images/hero-fabrication.jpg',
               description:
-                'Industrial services, grinding, balancing, turbine fitment, sand blasting, painting, and precision engineering services',
+                'Industrial services including pump erection, commissioning, turbine runner machining, grinding, balancing, turbine fitment, sand blasting, painting, and precision engineering services',
               url: 'https://sangam-enterprise.in',
               telephone: '+91-9974880864',
               email: 'info@sangamenterprise.in',
@@ -144,6 +148,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               knowsAbout: [
                 'Pump Erection',
                 'Pump Commissioning',
+                'Turbine Runner Machining',
+                'Turbine Runner Assembly',
                 'CNC Machining',
                 'Grinding Works',
                 'Balancing Services',

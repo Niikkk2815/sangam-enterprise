@@ -15,6 +15,15 @@ const works = [
     tags: ["Turbine Fitment", "On-Site", "Precision"],
   },
   {
+    id: 1.5,
+    title: "Turbine Runner Machining & Assembly",
+    client: "Power Generation OEM",
+    category: "Turbine Runner",
+    image: "/images/turbine-fitment.jpg",
+    description: "Complete turbine runner manufacturing including precision CNC machining of shaft and hub, blade/bucket fitment to exact tolerances, dynamic balancing post-assembly, and quality verification to OEM standards.",
+    tags: ["Runner Machining", "Precision", "Assembly", "Balancing"],
+  },
+  {
     id: 2,
     title: "Pump Erection & Alignment",
     client: "Industrial Client — Vadodara",
@@ -61,7 +70,7 @@ const works = [
   },
 ]
 
-const categories = ["All", "Pump Erection", "Pump Commissioning", "Grinding Works", "Turbine Works", "Painting Works"]
+const categories = ["All", "Pump Erection", "Pump Commissioning", "Grinding Works", "Turbine Runner", "Turbine Works", "Painting Works"]
 
 export function CompletedWorksSection() {
   const ref = useRef<HTMLDivElement>(null)

@@ -6,9 +6,10 @@ import { Phone, Mail, MapPin, ArrowUp, ExternalLink } from "lucide-react"
 
 const services = [
   "Pump Erection & Commissioning",
+  "Turbine Runner Machining & Assembly",
+  "Template Fitment for Turbines",
   "Grinding Works",
   "Balancing Works",
-  "Template Fitment for Turbines",
   "Sand Blasting Works",
   "Painting Works",
   "Packaging Works",

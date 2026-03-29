@@ -109,9 +109,9 @@ export function AboutSection() {
               </h2>
               <p className="text-muted-foreground leading-relaxed font-medium text-base mb-4 text-pretty">
                 Sangam Enterprise is a Vadodara-based proprietorship firm established in 2010, specializing in industrial
-                services, precision machining, grinding, dynamic balancing, turbine fitment, sand
+                services including pump erection & commissioning, turbine runner machining, precision machining, grinding, dynamic balancing, turbine fitment, sand
                 blasting, painting, and packaging services. We operate from a well-equipped facility
-                in Karelibaug and workshop at Makarpura GIDC, Vadodara, serving clients across the pumps, power, and heavy
+                in Karelibaug and workshop at Makarpura GIDC, Vadodara, serving clients across the pumps, power generation, and heavy
                 engineering industries.
               </p>
               <p className="text-muted-foreground leading-relaxed font-medium text-base mb-4 text-pretty">

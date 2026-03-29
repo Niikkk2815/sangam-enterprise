@@ -5,9 +5,10 @@ import { Phone, Mail, MapPin, Clock, Send, ChevronDown, Building2, Factory } fro
 
 const services = [
   "Pump Erection & Commissioning",
+  "Turbine Runner Machining & Assembly",
+  "Template Fitment for Turbines",
   "Grinding Works",
   "Balancing Works",
-  "Template Fitment for Turbines",
   "Sand Blasting Works",
   "Painting Works",
   "Packaging Works",

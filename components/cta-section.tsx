@@ -46,7 +46,7 @@ export function CTASection() {
                 Ready to Discuss Your Industrial Service Requirements?
               </h2>
               <p className="text-white/70 text-base font-medium leading-relaxed text-pretty">
-                Whether it is pump erection, commissioning, grinding, balancing, turbine fitment, or a complete
+                Whether it is pump erection, commissioning, turbine runner machining, grinding, balancing, turbine fitment, or a complete
                 turnkey industrial service job — our team will review your requirements,
                 advise on the best process, and deliver a detailed quotation within 24 hours.
               </p>

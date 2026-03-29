@@ -12,9 +12,9 @@ const stats = [
 ]
 
 const bullets = [
-  "Pump erection, alignment & commissioning",
-  "Grinding, balancing & turbine fitment",
-  "Sand blasting, painting & packaging",
+  "Pump erection, commissioning & alignment",
+  "Turbine runner machining & turbine fitment",
+  "Grinding, balancing, sand blasting & painting",
   "On-time delivery, zero-compromise quality",
 ]
 
@@ -79,7 +79,7 @@ export function HeroSection() {
                 {" "}& Engineering
               </h1>
               <p className="mt-5 text-white/75 text-base lg:text-lg leading-relaxed font-medium max-w-xl text-pretty">
-                Sangam Enterprise delivers end-to-end pump erection, commissioning, grinding, balancing, turbine
+                Sangam Enterprise delivers end-to-end pump erection, commissioning, turbine runner machining, grinding, balancing, turbine
                 fitment, sand blasting, painting, and packaging — trusted by Xylem, Voith,
                 KBL-Pune and more across India.
               </p>

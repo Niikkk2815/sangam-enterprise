@@ -4,8 +4,8 @@ import { useEffect, useRef } from "react"
 
 const partners = [
   { name: "Xylem Water Solutions", abbr: "XWS", sector: "Water & Fluid Management" },
-  { name: "Jyoti Labs", abbr: "JL", sector: "Electrical Rotating Machines" },
-  { name: "Wellbore", abbr: "WB", sector: "Oil & Gas Equipment" },
+  { name: "Jyoti Ltd", abbr: "JL", sector: "Electrical Rotating Machines" },
+  { name: "Wellbore Engineering Co.", abbr: "WB", sector: "Oil & Gas Equipment" },
   { name: "KBL-Pune", abbr: "KBL", sector: "Kirloskar Brothers — Pumps" },
   { name: "Willopower", abbr: "WP", sector: "Power & Engineering" },
   { name: "Voith", abbr: "VT", sector: "Drives & Turbine Systems" },

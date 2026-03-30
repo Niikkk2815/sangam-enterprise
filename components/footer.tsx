@@ -156,7 +156,7 @@ export function Footer() {
                 Partner Companies
               </h3>
               <div className="flex flex-wrap gap-1.5">
-                {["Xylem", "Jyoti Labs", "Wellbore", "KBL-Pune", "Willopower", "Voith", "+ More"].map((p) => (
+                {['Xylem', 'Jyoti Ltd', 'Wellbore Engineering Co.', 'KBL-Pune', 'Willopower', 'Voith', '+ More'].map((p) => (
                   <span
                     key={p}
                     className={`text-[10px] font-semibold px-2 py-1 rounded ${p === "+ More" ? "text-accent bg-accent/20" : "text-background/50 bg-background/8"}`}

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://sangam-enterprise.in'),
   title: 'Sangam Enterprise | Pump Erection & Commissioning, Grinding & Engineering — Vadodara',
   description:
-    'Sangam Enterprise — GST-registered pump erection, commissioning, turbine runner machining, CNC machining, grinding, balancing, turbine fitment, sand blasting, painting & packaging services in Vadodara, Gujarat. 50+ skilled employees, 15+ years excellence. Trusted partner of Xylem, Voith, KBL-Pune, Jyoti Labs.',
+    'Sangam Enterprise — GST-registered pump erection, commissioning, turbine runner machining, CNC machining, grinding, balancing, turbine fitment, sand blasting, painting & packaging services in Vadodara, Gujarat. 50+ skilled employees, 15+ years excellence. Trusted partner of Xylem, Voith, KBL-Pune, Jyoti Ltd.',
   icons: {
     icon: [
       {
